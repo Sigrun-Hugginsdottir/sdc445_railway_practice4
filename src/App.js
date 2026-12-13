@@ -9,6 +9,9 @@ function App() {
         <p>
           Railway practice with Benjamin Levitt.
         </p>
+        <p>
+          This line is to show that the code has been updated and pushed to the repository.
+        </p>
         <a
           className="App-link"
           href="https://reactjs.org"
